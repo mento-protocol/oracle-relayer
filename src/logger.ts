@@ -29,6 +29,7 @@ export default function getLogger(
 
   const transports: winston.transport[] = [
     // Cloud Logging transport with proper resource descriptor for Cloud Run
+    // eslint-disable-next-line @typescript-eslint/no-unsafe-class-instance-assignment -- Nominal alias false positive: https://github.com/typescript-eslint/typescript-eslint/issues/13234
     new LoggingWinston({
       projectId: config.GCP_PROJECT_ID,
       labels: {
