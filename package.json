@@ -74,7 +74,7 @@
     "@google-cloud/logging-winston": "^7.4.0",
     "@google-cloud/secret-manager": "^8.1.0",
     "env-schema": "^8.0.2",
-    "viem": "^2.58.8",
+    "viem": "^2.58.13",
     "winston": "^3.19.0"
   },
   "devDependencies": {
